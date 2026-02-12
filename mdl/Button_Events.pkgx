@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Top_Level_Package xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>Button_Events</Name>
+  <Identifier>6415fff6-65f5-4436-a420-75868e5b7d83</Identifier>
+  <Description>Gathers interfaces allowing to manage button events.</Description>
+  <Packages />
+  <Types />
+  <Interfaces>
+    <Event_Interface>
+      <Name>Button_Released</Name>
+      <Identifier>68e27ae1-da62-4f28-ac0a-9caee9a22f44</Identifier>
+      <Description>Sent when a push button is released.</Description>
+      <Parameters />
+    </Event_Interface>
+    <Event_Interface>
+      <Name>Button_Pressed</Name>
+      <Identifier>36530ec3-3e15-4e02-a253-2e472d582bd7</Identifier>
+      <Description>Sent when a push button is pressed.</Description>
+      <Parameters />
+    </Event_Interface>
+  </Interfaces>
+  <Component_Types />
+  <Compositions />
+</Top_Level_Package>
